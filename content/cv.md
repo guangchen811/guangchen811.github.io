@@ -12,14 +12,14 @@ aliases:
 
 # Research Interests
 
-Data Validation, Large Language Models, Graph Analytics, Compound AI Systems
+Data Validation, Large Language Models, Graph Analytics, Compound Systems
 
 # Research Experience
 
-- Feb. 2022 - May. 2023: **Machine Learning Research Intern**, [LinkedIn](https://www.linkedin.com/), Beijing, China.
+- Feb. 2022 - May. 2023: **Software Engineer Intern**, [LinkedIn](https://www.linkedin.com/), Beijing, China.
     - Professional Network Matters: Connections Empower Person-Job Fit
         - Perform data collection, data cleaning, and data analysis with Spark and SQL on LinkedIn's internal database.
-        - Literature review on Person-Job Fit and Heterogeneous Graph Neural Networks.
+        - Literature review on Person-Job Fit and HGNN.
         - Design and implement a heterogeneous graph neural network model for Person-Job Fit.
         - The corresponding paper has been **accepted** by [WSDM 2024](https://www.wsdm-conference.org/2024/).
     - A Hierarchical Framework with Multitask Co-Pretraining on Semi-Structured Data towards Effective Person-Job Fit
@@ -42,13 +42,10 @@ Data Validation, Large Language Models, Graph Analytics, Compound AI Systems
 - Pierre Lubitzsch, Olga Ovcharenko, **Hao Chen**, Maarten de Rijke, Sebastian Schelter, [Towards a Real-World Aligned Benchmark for Unlearning in Recommender Systems](https://doi.org/10.48550/arXiv.2508.17076) (FAccTRec Workshop @ RecSys 2025)
 - Yuchen Tian, Kaixin Li, **Hao Chen**, Ziyang Luo, Hongzhan Lin, Sebastian Schelter, Lun Du, Jing Ma, [AmbiGraph-Eval: Can LLMs Effectively Handle Ambiguous Graph Queries?](https://doi.org/10.48550/arXiv.2508.09631) (arXiv 2025)
 
-# Open Source Projects
+# Academic Service
 
-- Maintainer of [TADV](https://github.com/guangchen811/tadv)
-    - A framework for task-aware data validation that leverages language models to generate data validation rules.
-- Maintainer of [DescKGC](https://guangchen811.github.io/DescKGC/)
-    - A python package for knowledge graph completion which highlight the importance of descriptions of entities.
-- Made **small** contributions to open source projects, like [Langchain](https://langchain.com/), [SuperAGI](https://github.com/TransformerOptimus/SuperAGI).
+- Journal Reviewer: ACM Transactions on Knowledge Discovery from Data (TKDD)
+- Conference Reviewer: WWW 2027, CIKM 2026 (Demo Track)
 
 # Education
 

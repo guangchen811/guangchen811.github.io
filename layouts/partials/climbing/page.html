@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>{{ .Title }} · Climbing With Me</title>
+  <meta name="climbing-api" content="{{ site.Params.climbing.apiUrl }}">
+  <meta name="climbing-base" content="{{ "climbing/" | relURL }}">
+  <link rel="icon" href="{{ "images/favicon.png" | relURL }}">
+  <link rel="stylesheet" href="{{ "climbing/style.css" | relURL }}">
+</head>
+<body data-view="{{ .Params.view | default "home" }}">
+  <div class="wrap">
+    <header class="top"><a href="{{ "climbing/" | relURL }}">🧗 Climbing With Me</a></header>
+    <main id="app">
+      <noscript><p class="notice error">This page needs JavaScript.</p></noscript>
+      <p class="muted">Loading…</p>
+    </main>
+  </div>
+  <script src="{{ "climbing/app.js" | relURL }}" defer></script>
+</body>
+</html>

@@ -61,6 +61,11 @@ params:
         weight: 2
   ShowAllPagesInArchive: true
 
+  # Climbing With Me (/climbing/): address of the climbing-api Worker.
+  # Leave empty until the Worker is deployed; the pages then say they aren't set up yet.
+  climbing:
+    apiUrl: ""
+
   socialIcons:
     - name: github
       url: "https://github.com/guangchen811/guangchen811.github.io"

@@ -1,0 +1,33 @@
+# Cloudflare Worker for Climbing With Me. See climbing-api/README.md for setup.
+name = "climbing-api"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+
+# Reminder check runs hourly; the Worker only sends from 18:00 Berlin time,
+# for sessions the next day, so daylight saving time needs no change here.
+[triggers]
+crons = ["0 * * * *"]
+
+[vars]
+# Where the pages live (GitHub Pages). Links in emails point here.
+SITE_URL = "https://hchen.io/climbing"
+# This Worker's own address, used for the mail apps' one-click unsubscribe.
+# Replace after the first deploy prints the workers.dev address.
+API_URL = "https://climbing-api.REPLACE-ME.workers.dev"
+# Pages allowed to call the API from a browser (comma separated).
+ALLOWED_ORIGINS = "https://hchen.io,https://guangchen811.github.io"
+# Sender shown on every email. The domain must be verified in Resend.
+MAIL_FROM = "Hao's climbing days <climbing@hchen.io>"
+ORGANIZER_NAME = "Hao"
+
+# Secrets: set with `npx wrangler secret put NAME`, never commit them.
+#   RESEND_API_KEY  - Resend API key (sending access is enough)
+#   SESSION_SECRET  - long random string that signs admin sign-ins
+#   ADMIN_EMAIL     - the one address that may sign in to the admin pages
+#   REPLY_TO        - optional, where replies to the emails should go
+
+[[d1_databases]]
+binding = "DB"
+database_name = "climbing"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"

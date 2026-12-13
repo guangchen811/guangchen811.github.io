@@ -1,0 +1,121 @@
+/* Climbing With Me: one small stylesheet for every page under /climbing/. */
+:root {
+  --bg: #f6f5f1;
+  --card: #ffffff;
+  --text: #1d1d1b;
+  --muted: #6b6b6b;
+  --line: #e2e0d8;
+  --accent: #1f6f4a;
+  --accent-text: #ffffff;
+  --danger: #b3261e;
+  --ok-bg: #e6f2ea;
+  --err-bg: #fbe9e7;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1b1c1a;
+    --card: #242522;
+    --text: #ecebe6;
+    --muted: #a3a29c;
+    --line: #3a3b37;
+    --accent: #5bbf8a;
+    --accent-text: #10140f;
+    --danger: #f2877e;
+    --ok-bg: #1f3328;
+    --err-bg: #3a2220;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.5 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px 16px 64px;
+}
+header.top { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; color: var(--muted); font-size: 14px; }
+header.top a { color: inherit; text-decoration: none; }
+h1 { font-size: 1.6rem; line-height: 1.25; margin: 0.4em 0 0.6em; }
+h2 { font-size: 1.1rem; margin: 1.6em 0 0.4em; }
+a { color: var(--accent); }
+.muted, small { color: var(--muted); }
+small { display: block; font-size: 0.82rem; margin-top: 2px; }
+
+.notice { padding: 10px 14px; border-radius: 8px; background: var(--card); border: 1px solid var(--line); }
+.notice.ok { background: var(--ok-bg); border-color: transparent; }
+.notice.error { background: var(--err-bg); border-color: transparent; }
+
+.facts { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; margin: 0 0 20px; }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; white-space: pre-line; }
+
+button, .button {
+  display: inline-block;
+  font: inherit;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 2px solid var(--accent);
+  background: var(--accent);
+  color: var(--accent-text);
+  cursor: pointer;
+  text-decoration: none;
+}
+button.secondary { background: transparent; color: var(--accent); }
+button.chosen { outline: 3px solid var(--accent); outline-offset: 2px; }
+button.secondary.chosen { background: var(--accent); color: var(--accent-text); }
+button.danger { background: transparent; color: var(--danger); border-color: var(--danger); }
+button.small { padding: 4px 10px; font-size: 0.85rem; }
+button:disabled { opacity: 0.5; cursor: default; }
+.buttons { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 16px; }
+
+input, select, textarea {
+  font: inherit;
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--text);
+  margin-top: 4px;
+}
+label { display: block; font-weight: 500; }
+label.check { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; }
+label.check input { width: auto; margin-top: 5px; }
+.stack > * + * { margin-top: 14px; }
+.row { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.inline { display: flex; gap: 8px; align-items: flex-end; margin: 12px 0; }
+.inline label { flex: 1; }
+
+.cards { list-style: none; padding: 0; margin: 0; }
+.cards li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.cards li a { display: flex; flex-direction: column; text-decoration: none; color: var(--text); }
+.cards li.cancelled { opacity: 0.6; }
+.badge, .counts { font-size: 0.85rem; color: var(--muted); white-space: nowrap; }
+.badge.in { color: var(--accent); font-weight: 600; }
+
+.people { padding-left: 20px; margin: 0; }
+.links { margin-top: 28px; font-size: 0.95rem; }
+.privacy { margin-top: 28px; color: var(--muted); font-size: 0.92rem; }
+.privacy summary { cursor: pointer; }
+
+.admin-nav { display: flex; flex-wrap: wrap; gap: 4px 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.admin-nav a { text-decoration: none; color: var(--muted); }
+.admin-nav a.active { color: var(--text); font-weight: 600; }
+table.subs { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+table.subs th, table.subs td { text-align: left; padding: 6px 8px 6px 0; border-bottom: 1px solid var(--line); word-break: break-word; }
